@@ -4,10 +4,8 @@
   <!-- Props for local testing, used by the demo project -->
   <PropertyGroup>
     <BinternalTaskAssembly Condition="'$(MSBuildRuntimeType)' == 'Core'"
-      >$(MSBuildThisFileDirectory)/bin/$(Configuration)/netstandard2.0/Binternal.dll</BinternalTaskAssembly
-    >
+      >$(MSBuildThisFileDirectory)/bin/$(Configuration)/netstandard2.0/Binternal.dll</BinternalTaskAssembly>
     <BinternalTaskAssembly Condition="'$(MSBuildRuntimeType)' != 'Core'"
-      >$(MSBuildThisFileDirectory)/bin/$(Configuration)/net472/Binternal.dll</BinternalTaskAssembly
-    >
+      >$(MSBuildThisFileDirectory)/bin/$(Configuration)/net472/Binternal.dll</BinternalTaskAssembly>
   </PropertyGroup>
 </Project>

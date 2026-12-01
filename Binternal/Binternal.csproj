@@ -20,18 +20,18 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="CSharpier.MSBuild" PrivateAssets="all" />
+    <PackageReference Include="CSharpier.MsBuild" PrivateAssets="all" />
     <PackageReference Include="ILRepack.Lib" PrivateAssets="all" />
     <!-- Needs to be pinned to lowest supported version for compatibility with older SDKs -->
     <PackageReference
       Include="Microsoft.Build.Framework"
-      VersionOverride="16.8.0"
+      VersionOverride="18.12.2"
       PrivateAssets="all"
     />
     <!-- Needs to be pinned to lowest supported version for compatibility with older SDKs -->
     <PackageReference
       Include="Microsoft.Build.Utilities.Core"
-      VersionOverride="16.8.0"
+      VersionOverride="18.12.2"
       ExcludeAssets="runtime"
       PrivateAssets="all"
     />
