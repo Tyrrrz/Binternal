@@ -25,13 +25,13 @@
     <!-- Needs to be pinned to lowest supported version for compatibility with older SDKs -->
     <PackageReference
       Include="Microsoft.Build.Framework"
-      VersionOverride="18.12.2"
+      VersionOverride="16.8.0"
       PrivateAssets="all"
     />
     <!-- Needs to be pinned to lowest supported version for compatibility with older SDKs -->
     <PackageReference
       Include="Microsoft.Build.Utilities.Core"
-      VersionOverride="18.12.2"
+      VersionOverride="16.8.0"
       ExcludeAssets="runtime"
       PrivateAssets="all"
     />
